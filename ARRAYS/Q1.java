@@ -10,13 +10,13 @@ import java.util.Arrays;
     }
  }
 
- public class Q1{
+ public class Q1{ 
     public static void main(String[] args) {
         int arr1[]={1,2,3,4,5,9};
         System.out.println(Solution.sortArr(arr1));
     }
  }
- 
+
 
 // optimal
 
